@@ -1,0 +1,8 @@
+# Exclude personal settings & shortcuts
+settings.json
+*.lnk
+
+# Exclude third-party binary, keys, and game ISOs
+PS3Dec.exe
+*.dkey
+*.iso
